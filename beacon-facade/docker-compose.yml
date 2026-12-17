@@ -1,6 +1,6 @@
 services:
   beacon-facade:
-    image: fairdatasystems/beaconfacade:2026-11-08@sha256:d0926434abc87d236e86e682a3c9d6df00553a6e20b4ea3dc41d1cb306cf1c48
+    image: fairdatasystems/beaconfacade:2026-12-17@sha256:0311f89e6bf6724bffe7058c28329dd017cec3017cabd474db6dc08d5af0a934
     restart: always
     security_opt:
       - "no-new-privileges:true"
