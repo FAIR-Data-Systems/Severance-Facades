@@ -4,6 +4,29 @@ All notable changes to this project are documented here. Format loosely follows 
 
 ## [Unreleased]
 
+### Security
+
+- Both facades: `rack` 3.2.8 -> 3.2.9 (pulled in by the `sinatra` 4.2.2 bump), fixing two advisories
+  published on 2026-12-03. GHSA-f7cc-57h7-qrcg (medium): Rack's query-string parser can be made to
+  allocate memory out of proportion to the request -- reachable without credentials, since Sinatra
+  parses request parameters before any route runs. GHSA-58mf-c3jj-277p (high): CPU exhaustion in the
+  multipart parser -- most likely not reachable here, as both facades already refuse multipart bodies
+  (`415`) before anything parses them, but fixed all the same. Dependabot's PR titles named only
+  `sinatra`.
+
+### Changed
+
+- Both facades: `sinatra` 4.2.1 -> 4.2.2 (with `rack-protection` 4.2.2, `tilt` 2.10.0), `puma` 8.0.2 ->
+  8.2.0, `json` 3.1.0 -> 3.3.1, `erb` 6.0.7 -> 6.1.0, `resolv` 0.8.1 -> 0.8.2. Replaces Dependabot PRs
+  #20, #21 and #30-#37 with one change, since all ten edit the same two lockfiles. Verified on the
+  production base image (`ruby:4.0-alpine`): shallot-facade's 34 specs and beacon-facade's 7 pass; both
+  built images boot and serve, load the new versions under `bundle exec`, and still refuse multipart.
+
+### Credits
+
+- Mark Wilkinson started a pre-Christmas sweep of open issues and PRs across his projects and chose
+  this Dependabot backlog to clear first.
+
 ## [0.2.0] - 2026-11-06 (both facades)
 
 **Breaking:** both facades refuse to start without their Severance token, and beacon-facade also
