@@ -1,0 +1,2761 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.69.1"
+  },
+  "ReportID": "01a284f3-0e7c-764b-98b3-a1427c65c14d",
+  "CreatedAt": "2026-12-17T18:00:51.196416462+01:00",
+  "ArtifactID": "sha256:69a00610d60a08f05f71fdd1b6f5b2036980f9562b7a797bfcd9c5f87343c2ec",
+  "ArtifactName": "fairdatasystems/beaconfacade:2026-12-17",
+  "ArtifactType": "container_image",
+  "Metadata": {
+    "Size": 109542912,
+    "OS": {
+      "Family": "alpine",
+      "Name": "3.25.1"
+    },
+    "ImageID": "sha256:44b0513dca1de0f349d53a9b13ec3dbe36c8c4bce59163d4950dbdf458aa221c",
+    "DiffIDs": [
+      "sha256:192ef72f2d77ba1ab2ecf129e48326122398b53a3b67f8b5301e97c807a02eb3",
+      "sha256:6bf0e1fba976d51d510315b7cb845639491ff0b7ad7237dab3b600a90570c959",
+      "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a",
+      "sha256:5e2b087a5181db8bd7a2cb2c8a9896ea69a7eea7590a84e07b837848b0ad46b3",
+      "sha256:37a9bed100b9f76ab5b01acba76714c9d2cf69d4aa183b95967a99538f64297c",
+      "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+      "sha256:897f8579dcd6468ae9f1ba2c29797d846037f6f3595f8fcf91b7e4c19d330dc9",
+      "sha256:f293faa77d1f7c2d82a0bbb11f88b68fe8f9f1374b580937f9d3b4357522333c",
+      "sha256:030e09eaf6074ae98f3519dd2cf6658be71fa2b5cb4f3c0fa84962abcd2faa9b",
+      "sha256:c337dc3adc20cd531a43be7cb1521f489b592739b465f2630eb44ddaba33c3cb",
+      "sha256:d6933f48a4ebcb8639a3ea3080bdfc369ddd155f9279e0f7ccf2b0cd2ab80386",
+      "sha256:3d699dd362dc27003712734dfbcaa8bdf8ece3990cde87758f845d3180fdd191",
+      "sha256:116bb17b77bce503df79970c3a11481c4c162a441f2ac2c7ed0baf4b197d1fb5"
+    ],
+    "RepoTags": [
+      "fairdatasystems/beaconfacade:2026-12-17"
+    ],
+    "Reference": "fairdatasystems/beaconfacade:2026-12-17",
+    "ImageConfig": {
+      "architecture": "amd64",
+      "created": "2026-12-17T17:00:47.30284923Z",
+      "docker_version": "28.2.2",
+      "history": [
+        {
+          "created": "2026-12-16T01:13:48Z",
+          "created_by": "ADD alpine-minirootfs-3.25.1-x86_64.tar.gz / # buildkit",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-12-16T01:13:48Z",
+          "created_by": "CMD [\"/bin/sh\"]",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-16T02:55:11Z",
+          "created_by": "RUN /bin/sh -c set -eux; \tmkdir -p /usr/local/etc; \techo 'gem: --no-document' >> /usr/local/etc/gemrc # buildkit",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-12-16T02:57:41Z",
+          "created_by": "ENV LANG=C.UTF-8",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-16T02:57:41Z",
+          "created_by": "ENV RUBY_VERSION=4.0.10",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-16T02:57:41Z",
+          "created_by": "ENV RUBY_DOWNLOAD_URL=https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.xz",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-16T02:57:41Z",
+          "created_by": "ENV RUBY_DOWNLOAD_SHA256=1537f7a6003c436546ecab6b48b6e7725a9af2328f45a8af7f42f41c5df90ab8",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-16T02:57:41Z",
+          "created_by": "RUN /bin/sh -c set -eux; \t\tapk add --no-cache --virtual .ruby-builddeps \t\tautoconf \t\tbzip2 \t\tbzip2-dev \t\tca-certificates \t\tcoreutils \t\tdpkg-dev dpkg \t\tg++ \t\tgcc \t\tgdbm-dev \t\tglib-dev \t\tgmp-dev \t\tlibc-dev \t\tlibffi-dev \t\tlibxml2-dev \t\tlibxslt-dev \t\tlinux-headers \t\tmake \t\tncurses-dev \t\topenssl \t\topenssl-dev \t\tpatch \t\tprocps \t\tyaml-dev \t\tzlib-dev \t\truby \t\ttar \t\txz \t\tyaml-dev \t\tzlib-dev \t; \t\trustArch=; \tapkArch=\"$(apk --print-arch)\"; \tcase \"$apkArch\" in \t\t'x86_64') rustArch='x86_64-unknown-linux-musl'; rustupUrl='https://static.rust-lang.org/rustup/archive/1.28.2/x86_64-unknown-linux-musl/rustup-init'; rustupSha256='e6599a1c7be58a2d8eaca66a80e0dc006d87bbcf780a58b7343d6e14c1605cb2' ;; \t\t'aarch64') rustArch='aarch64-unknown-linux-musl'; rustupUrl='https://static.rust-lang.org/rustup/archive/1.28.2/aarch64-unknown-linux-musl/rustup-init'; rustupSha256='a97c8f56d7462908695348dd8c71ea6740c138ce303715793a690503a94fc9a9' ;; \tesac; \t\tif [ -n \"$rustArch\" ]; then \t\tmkdir -p /tmp/rust; \t\t\t\twget -O /tmp/rust/rustup-init \"$rustupUrl\"; \t\techo \"$rustupSha256 */tmp/rust/rustup-init\" | sha256sum --check --strict; \t\tchmod +x /tmp/rust/rustup-init; \t\t\t\texport RUSTUP_HOME='/tmp/rust/rustup' CARGO_HOME='/tmp/rust/cargo'; \t\texport PATH=\"$CARGO_HOME/bin:$PATH\"; \t\t/tmp/rust/rustup-init -y --no-modify-path --profile minimal --default-toolchain '1.91.1' --default-host \"$rustArch\"; \t\t\t\trustc --version; \t\tcargo --version; \tfi; \t\twget -O ruby.tar.xz \"$RUBY_DOWNLOAD_URL\"; \techo \"$RUBY_DOWNLOAD_SHA256 *ruby.tar.xz\" | sha256sum --check --strict; \t\tmkdir -p /usr/src/ruby; \ttar -xJf ruby.tar.xz -C /usr/src/ruby --strip-components=1; \trm ruby.tar.xz; \t\tcd /usr/src/ruby; \t\twget -O 'thread-stack-fix.patch' 'https://bugs.ruby-lang.org/attachments/download/7081/0001-thread_pthread.c-make-get_main_stack-portable-on-lin.patch'; \techo '3ab628a51d92fdf0d2b5835e93564857aea73e0c1de00313864a94a6255cb645 *thread-stack-fix.patch' | sha256sum --check --strict; \tpatch -p1 -i thread-stack-fix.patch; \trm thread-stack-fix.patch; \t\tautoconf; \tgnuArch=\"$(dpkg-architecture --query DEB_BUILD_GNU_TYPE)\"; \texport LDFLAGS='-Wl,-z,relro -Wl,-z,now'; \t./configure \t\t--build=\"$gnuArch\" \t\t--disable-install-doc \t\t--enable-shared \t\t${rustArch:+--enable-yjit} \t\t${rustArch:+--enable-zjit} \t; \tmake -j \"$(nproc)\"; \tmake install; \t\trm -rf /tmp/rust; \trunDeps=\"$( \t\tscanelf --needed --nobanner --format '%n#p' --recursive /usr/local \t\t\t| tr ',' '\\n' \t\t\t| sort -u \t\t\t| awk 'system(\"[ -e /usr/local/lib/\" $1 \" ]\") == 0 { next } { print \"so:\" $1 }' \t)\"; \tapk add --no-network --virtual .ruby-rundeps $runDeps; \tapk del --no-network .ruby-builddeps; \t\tcd /; \trm -r /usr/src/ruby; \tif \t\tapk --no-network list --installed \t\t\t| grep -v '^[.]ruby-' \t\t\t| grep -i ruby \t; then \t\texit 1; \tfi; \t[ \"$(command -v ruby)\" = '/usr/local/bin/ruby' ]; \truby --version; \tgem --version; \tbundle --version # buildkit",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-12-16T02:57:41Z",
+          "created_by": "ENV GEM_HOME=/usr/local/bundle",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-16T02:57:41Z",
+          "created_by": "ENV BUNDLE_SILENCE_ROOT_WARNING=1 BUNDLE_APP_CONFIG=/usr/local/bundle",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-16T02:57:41Z",
+          "created_by": "ENV PATH=/usr/local/bundle/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-16T02:57:42Z",
+          "created_by": "RUN /bin/sh -c set -eux; \tmkdir \"$GEM_HOME\"; \tchmod 1777 \"$GEM_HOME\" # buildkit",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-12-16T02:57:42Z",
+          "created_by": "CMD [\"irb\"]",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-17T16:43:18Z",
+          "created_by": "RUN /bin/sh -c addgroup -S beacon &&     adduser -S -G beacon -h /app -s /sbin/nologin beacon # buildkit",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-12-17T16:43:18Z",
+          "created_by": "WORKDIR /app",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-12-17T16:44:40Z",
+          "created_by": "COPY /usr/local/bundle /usr/local/bundle # buildkit",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-12-17T17:00:29Z",
+          "created_by": "COPY --chown=beacon:beacon Gemfile Gemfile.lock VERSION app.rb config.ru ./ # buildkit",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-12-17T17:00:29Z",
+          "created_by": "COPY --chown=beacon:beacon lib/ ./lib/ # buildkit",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-12-17T17:00:31Z",
+          "created_by": "RUN /bin/sh -c gem uninstall -i /usr/local/lib/ruby/gems/3.2.0 net-imap --all --force || true # buildkit",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-12-17T17:00:32Z",
+          "created_by": "RUN /bin/sh -c gem uninstall -i /usr/local/lib/ruby/gems/3.2.0 erb --all --force || true # buildkit",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-12-17T17:00:34Z",
+          "created_by": "RUN /bin/sh -c gem uninstall -i /usr/local/lib/ruby/gems/3.2.0 resolv --all --force || true # buildkit",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-12-17T17:00:34Z",
+          "created_by": "ARG BEACON_FACADE_VERSION=0.2.1",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-17T17:00:34Z",
+          "created_by": "LABEL org.opencontainers.image.title=beacon-facade org.opencontainers.image.version=0.2.1 org.opencontainers.image.description=Beacon v2-shaped facade for CARE-SM-2 over Severance",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-17T17:00:34Z",
+          "created_by": "USER beacon",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-17T17:00:34Z",
+          "created_by": "ENV BEACON_PORT=4567 BEACON_BIND=0.0.0.0",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-17T17:00:34Z",
+          "created_by": "EXPOSE map[4567/tcp:{}]",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-17T17:00:34Z",
+          "created_by": "CMD [\"sh\" \"-c\" \"bundle exec rackup -o ${BEACON_BIND} -p ${BEACON_PORT}\"]",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-17T17:00:47Z",
+          "created_by": "sh -c bundle exec rackup -o ${BEACON_BIND} -p ${BEACON_PORT}"
+        }
+      ],
+      "os": "linux",
+      "rootfs": {
+        "type": "layers",
+        "diff_ids": [
+          "sha256:192ef72f2d77ba1ab2ecf129e48326122398b53a3b67f8b5301e97c807a02eb3",
+          "sha256:6bf0e1fba976d51d510315b7cb845639491ff0b7ad7237dab3b600a90570c959",
+          "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a",
+          "sha256:5e2b087a5181db8bd7a2cb2c8a9896ea69a7eea7590a84e07b837848b0ad46b3",
+          "sha256:37a9bed100b9f76ab5b01acba76714c9d2cf69d4aa183b95967a99538f64297c",
+          "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+          "sha256:897f8579dcd6468ae9f1ba2c29797d846037f6f3595f8fcf91b7e4c19d330dc9",
+          "sha256:f293faa77d1f7c2d82a0bbb11f88b68fe8f9f1374b580937f9d3b4357522333c",
+          "sha256:030e09eaf6074ae98f3519dd2cf6658be71fa2b5cb4f3c0fa84962abcd2faa9b",
+          "sha256:c337dc3adc20cd531a43be7cb1521f489b592739b465f2630eb44ddaba33c3cb",
+          "sha256:d6933f48a4ebcb8639a3ea3080bdfc369ddd155f9279e0f7ccf2b0cd2ab80386",
+          "sha256:3d699dd362dc27003712734dfbcaa8bdf8ece3990cde87758f845d3180fdd191",
+          "sha256:116bb17b77bce503df79970c3a11481c4c162a441f2ac2c7ed0baf4b197d1fb5"
+        ]
+      },
+      "config": {
+        "Cmd": [
+          "sh",
+          "-c",
+          "bundle exec rackup -o ${BEACON_BIND} -p ${BEACON_PORT}"
+        ],
+        "Env": [
+          "BEACON_SEVERANCE_AUTH_TOKEN=a31316f1de5308e295c2ec3e4b88be66cc4b25cf757cbd6af55546347739f49d",
+          "SHALLOT_FACADE_SEVERANCE_AUTH_TOKEN=a31316f1de5308e295c2ec3e4b88be66cc4b25cf757cbd6af55546347739f49d",
+          "BEACON_FACADE_AUTH_KEY=04f529b253b65a8dff18f6fc0822f068aaf935fbc9fcbc4c8febbceac57b2f72",
+          "PATH=/usr/local/bundle/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+          "LANG=C.UTF-8",
+          "RUBY_VERSION=4.0.10",
+          "RUBY_DOWNLOAD_URL=https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.xz",
+          "RUBY_DOWNLOAD_SHA256=1537f7a6003c436546ecab6b48b6e7725a9af2328f45a8af7f42f41c5df90ab8",
+          "GEM_HOME=/usr/local/bundle",
+          "BUNDLE_SILENCE_ROOT_WARNING=1",
+          "BUNDLE_APP_CONFIG=/usr/local/bundle",
+          "BEACON_PORT=4567",
+          "BEACON_BIND=0.0.0.0"
+        ],
+        "Labels": {
+          "org.opencontainers.image.description": "Beacon v2-shaped facade for CARE-SM-2 over Severance",
+          "org.opencontainers.image.title": "beacon-facade",
+          "org.opencontainers.image.version": "0.2.1"
+        },
+        "User": "beacon",
+        "WorkingDir": "/app",
+        "ExposedPorts": {
+          "4567/tcp": {}
+        }
+      }
+    },
+    "Layers": [
+      {
+        "Size": 8749568,
+        "DiffID": "sha256:192ef72f2d77ba1ab2ecf129e48326122398b53a3b67f8b5301e97c807a02eb3"
+      },
+      {
+        "Size": 3584,
+        "DiffID": "sha256:6bf0e1fba976d51d510315b7cb845639491ff0b7ad7237dab3b600a90570c959"
+      },
+      {
+        "Size": 83739136,
+        "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+      },
+      {
+        "Size": 2560,
+        "DiffID": "sha256:5e2b087a5181db8bd7a2cb2c8a9896ea69a7eea7590a84e07b837848b0ad46b3"
+      },
+      {
+        "Size": 10240,
+        "DiffID": "sha256:37a9bed100b9f76ab5b01acba76714c9d2cf69d4aa183b95967a99538f64297c"
+      },
+      {
+        "Size": 1024,
+        "DiffID": "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+      },
+      {
+        "Size": 13045760,
+        "DiffID": "sha256:897f8579dcd6468ae9f1ba2c29797d846037f6f3595f8fcf91b7e4c19d330dc9"
+      },
+      {
+        "Size": 18944,
+        "DiffID": "sha256:f293faa77d1f7c2d82a0bbb11f88b68fe8f9f1374b580937f9d3b4357522333c"
+      },
+      {
+        "Size": 15360,
+        "DiffID": "sha256:030e09eaf6074ae98f3519dd2cf6658be71fa2b5cb4f3c0fa84962abcd2faa9b"
+      },
+      {
+        "Size": 1536,
+        "DiffID": "sha256:c337dc3adc20cd531a43be7cb1521f489b592739b465f2630eb44ddaba33c3cb"
+      },
+      {
+        "Size": 1536,
+        "DiffID": "sha256:d6933f48a4ebcb8639a3ea3080bdfc369ddd155f9279e0f7ccf2b0cd2ab80386"
+      },
+      {
+        "Size": 1536,
+        "DiffID": "sha256:3d699dd362dc27003712734dfbcaa8bdf8ece3990cde87758f845d3180fdd191"
+      },
+      {
+        "Size": 3952128,
+        "DiffID": "sha256:116bb17b77bce503df79970c3a11481c4c162a441f2ac2c7ed0baf4b197d1fb5"
+      }
+    ]
+  },
+  "Results": [
+    {
+      "Target": "fairdatasystems/beaconfacade:2026-12-17 (alpine 3.25.1)",
+      "Class": "os-pkgs",
+      "Type": "alpine",
+      "Packages": [
+        {
+          "ID": ".ruby-rundeps@20261216.025741",
+          "Name": ".ruby-rundeps",
+          "Identifier": {
+            "PURL": "pkg:apk/alpine/.ruby-rundeps@20261216.025741?arch=noarch&distro=3.25.1",
+            "UID": "b12d72abe19ea873"
+          },
+          "Version": "20261216.025741",
+          "Arch": "noarch",
+          "DependsOn": [
+            "gmp@6.3.0-r4",
+            "libcrypto3@3.5.10-r0",
+            "libffi@3.8.3-r0",
+            "libgcc@15.2.0-r9",
+            "libssl3@3.5.10-r0",
+            "musl@1.2.6-r7",
+            "yaml@0.2.7-r0",
+            "zlib@1.4-r0"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "Digest": "sha1:da6621959aa995d0b1d4860cc8bb5ecb2670ccf6",
+          "AnalyzedBy": "apk"
+        },
+        {
+          "ID": "alpine-baselayout@3.8.0-r0",
+          "Name": "alpine-baselayout",
+          "Identifier": {
+            "PURL": "pkg:apk/alpine/alpine-baselayout@3.8.0-r0?arch=x86_64&distro=3.25.1",
+            "UID": "1d622cf70dd5d635"
+          },
+          "Version": "3.8.0-r0",
+          "Arch": "x86_64",
+          "SrcName": "alpine-baselayout",
+          "SrcVersion": "3.8.0-r0",
+          "Licenses": [
+            "GPL-2.0-only"
+          ],
+          "Maintainer": "Natanael Copa <ncopa@alpinelinux.org>",
+          "DependsOn": [
+            "alpine-baselayout-data@3.8.0-r0",
+            "busybox-binsh@1.38.0-r13"
+          ],
+          "Layer": {
+            "DiffID": "sha256:192ef72f2d77ba1ab2ecf129e48326122398b53a3b67f8b5301e97c807a02eb3"
+          },
+          "Digest": "sha1:7f183fb7e1aac01c4738f63a2de014536bbb7cd2",
+          "InstalledFiles": [
+            "etc/motd",
+            "etc/crontabs/root",
+            "etc/modprobe.d/aliases.conf",
+            "etc/modprobe.d/blacklist.conf",
+            "etc/modprobe.d/i386.conf",
+            "etc/profile.d/20locale.sh",
+            "etc/profile.d/README",
+            "etc/profile.d/color_prompt.sh.disabled",
+            "usr/lib/sysctl.d/00-alpine.conf",
+            "var/lock",
+            "var/run",
+            "var/spool/mail",
+            "var/spool/cron/crontabs"
+          ],
+          "AnalyzedBy": "apk"
+        },
+        {
+          "ID": "alpine-baselayout-data@3.8.0-r0",
+          "Name": "alpine-baselayout-data",
+          "Identifier": {
+            "PURL": "pkg:apk/alpine/alpine-baselayout-data@3.8.0-r0?arch=x86_64&distro=3.25.1",
+            "UID": "f4d3c6d575b41211"
+          },
+          "Version": "3.8.0-r0",
+          "Arch": "x86_64",
+          "SrcName": "alpine-baselayout",
+          "SrcVersion": "3.8.0-r0",
+          "Licenses": [
+            "GPL-2.0-only"
+          ],
+          "Maintainer": "Natanael Copa <ncopa@alpinelinux.org>",
+          "Layer": {
+            "DiffID": "sha256:192ef72f2d77ba1ab2ecf129e48326122398b53a3b67f8b5301e97c807a02eb3"
+          },
+          "Digest": "sha1:83e56390c6f4cc5b6dedbe3f5b3692a251f7adda",
+          "InstalledFiles": [
+            "etc/fstab",
+            "etc/group",
+            "etc/hostname",
+            "etc/hosts",
+            "etc/inittab",
+            "etc/modules",
+            "etc/mtab",
+            "etc/nsswitch.conf",
+            "etc/passwd",
+            "etc/profile",
+            "etc/protocols",
+            "etc/services",
+            "etc/shadow",
+            "etc/shells",
+            "etc/sysctl.conf"
+          ],
+          "AnalyzedBy": "apk"
+        },
+        {
+          "ID": "alpine-keys@2.6-r0",
+          "Name": "alpine-keys",
+          "Identifier": {
+            "PURL": "pkg:apk/alpine/alpine-keys@2.6-r0?arch=x86_64&distro=3.25.1",
+            "UID": "60ae758845534de4"
+          },
+          "Version": "2.6-r0",
+          "Arch": "x86_64",
+          "SrcName": "alpine-keys",
+          "SrcVersion": "2.6-r0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Maintainer": "Natanael Copa <ncopa@alpinelinux.org>",
+          "Layer": {
+            "DiffID": "sha256:192ef72f2d77ba1ab2ecf129e48326122398b53a3b67f8b5301e97c807a02eb3"
+          },
+          "Digest": "sha1:d6cf606cb7edc22858bf360411a2010b88d76de6",
+          "InstalledFiles": [
+            "etc/apk/keys/alpine-devel@lists.alpinelinux.org-4a6a0840.rsa.pub",
+            "etc/apk/keys/alpine-devel@lists.alpinelinux.org-5261cecb.rsa.pub",
+            "etc/apk/keys/alpine-devel@lists.alpinelinux.org-6165ee59.rsa.pub",
+            "usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-4a6a0840.rsa.pub",
+            "usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-5243ef4b.rsa.pub",
+            "usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-524d27bb.rsa.pub",
+            "usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-5261cecb.rsa.pub",
+            "usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-58199dcc.rsa.pub",
+            "usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-58cbb476.rsa.pub",
+            "usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-58e4f17d.rsa.pub",
+            "usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-5e69ca50.rsa.pub",
+            "usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-60ac2099.rsa.pub",
+            "usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-6165ee59.rsa.pub",
+            "usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-61666e3f.rsa.pub",
+            "usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-616a9724.rsa.pub",
+            "usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-616abc23.rsa.pub",
+            "usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-616ac3bc.rsa.pub",
+            "usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-616adfeb.rsa.pub",
+            "usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-616ae350.rsa.pub",
+            "usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-616db30d.rsa.pub",
+            "usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-66ba20fe.rsa.pub",
+            "usr/share/apk/keys/aarch64/alpine-devel@lists.alpinelinux.org-58199dcc.rsa.pub",
+            "usr/share/apk/keys/aarch64/alpine-devel@lists.alpinelinux.org-616ae350.rsa.pub",
+            "usr/share/apk/keys/armhf/alpine-devel@lists.alpinelinux.org-524d27bb.rsa.pub",
+            "usr/share/apk/keys/armhf/alpine-devel@lists.alpinelinux.org-616a9724.rsa.pub",
+            "usr/share/apk/keys/armv7/alpine-devel@lists.alpinelinux.org-524d27bb.rsa.pub",
+            "usr/share/apk/keys/armv7/alpine-devel@lists.alpinelinux.org-616adfeb.rsa.pub",
+            "usr/share/apk/keys/loongarch64/alpine-devel@lists.alpinelinux.org-66ba20fe.rsa.pub",
+            "usr/share/apk/keys/mips64/alpine-devel@lists.alpinelinux.org-5e69ca50.rsa.pub",
+            "usr/share/apk/keys/ppc64le/alpine-devel@lists.alpinelinux.org-58cbb476.rsa.pub",
+            "usr/share/apk/keys/ppc64le/alpine-devel@lists.alpinelinux.org-616abc23.rsa.pub",
+            "usr/share/apk/keys/riscv64/alpine-devel@lists.alpinelinux.org-60ac2099.rsa.pub",
+            "usr/share/apk/keys/riscv64/alpine-devel@lists.alpinelinux.org-616db30d.rsa.pub",
+            "usr/share/apk/keys/s390x/alpine-devel@lists.alpinelinux.org-58e4f17d.rsa.pub",
+            "usr/share/apk/keys/s390x/alpine-devel@lists.alpinelinux.org-616ac3bc.rsa.pub",
+            "usr/share/apk/keys/x86/alpine-devel@lists.alpinelinux.org-4a6a0840.rsa.pub",
+            "usr/share/apk/keys/x86/alpine-devel@lists.alpinelinux.org-5243ef4b.rsa.pub",
+            "usr/share/apk/keys/x86/alpine-devel@lists.alpinelinux.org-61666e3f.rsa.pub",
+            "usr/share/apk/keys/x86_64/alpine-devel@lists.alpinelinux.org-4a6a0840.rsa.pub",
+            "usr/share/apk/keys/x86_64/alpine-devel@lists.alpinelinux.org-5261cecb.rsa.pub",
+            "usr/share/apk/keys/x86_64/alpine-devel@lists.alpinelinux.org-6165ee59.rsa.pub"
+          ],
+          "AnalyzedBy": "apk"
+        },
+        {
+          "ID": "alpine-release@3.25.1-r0",
+          "Name": "alpine-release",
+          "Identifier": {
+            "PURL": "pkg:apk/alpine/alpine-release@3.25.1-r0?arch=x86_64&distro=3.25.1",
+            "UID": "c196d8c910bf459"
+          },
+          "Version": "3.25.1-r0",
+          "Arch": "x86_64",
+          "SrcName": "alpine-base",
+          "SrcVersion": "3.25.1-r0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Maintainer": "Natanael Copa <ncopa@alpinelinux.org>",
+          "DependsOn": [
+            "alpine-keys@2.6-r0"
+          ],
+          "Layer": {
+            "DiffID": "sha256:192ef72f2d77ba1ab2ecf129e48326122398b53a3b67f8b5301e97c807a02eb3"
+          },
+          "Digest": "sha1:158f0a22cb9ba08f4252bee78f8de60d6c460a34",
+          "InstalledFiles": [
+            "etc/alpine-release",
+            "etc/issue",
+            "etc/os-release",
+            "etc/secfixes.d/alpine",
+            "usr/lib/os-release"
+          ],
+          "AnalyzedBy": "apk"
+        },
+        {
+          "ID": "apk-tools@3.0.12-r0",
+          "Name": "apk-tools",
+          "Identifier": {
+            "PURL": "pkg:apk/alpine/apk-tools@3.0.12-r0?arch=x86_64&distro=3.25.1",
+            "UID": "9cba76f9c2eb6b42"
+          },
+          "Version": "3.0.12-r0",
+          "Arch": "x86_64",
+          "SrcName": "apk-tools",
+          "SrcVersion": "3.0.12-r0",
+          "Licenses": [
+            "GPL-2.0-only"
+          ],
+          "Maintainer": "Natanael Copa <ncopa@alpinelinux.org>",
+          "DependsOn": [
+            "ca-certificates-bundle@20261020-r0",
+            "libapk@3.0.12-r0",
+            "libcrypto3@3.5.10-r0",
+            "musl@1.2.6-r7",
+            "zlib@1.4-r0"
+          ],
+          "Layer": {
+            "DiffID": "sha256:192ef72f2d77ba1ab2ecf129e48326122398b53a3b67f8b5301e97c807a02eb3"
+          },
+          "Digest": "sha1:42b63351f45422d62a4e17a38dfc3932c42d0903",
+          "InstalledFiles": [
+            "sbin/apk"
+          ],
+          "AnalyzedBy": "apk"
+        },
+        {
+          "ID": "busybox@1.38.0-r13",
+          "Name": "busybox",
+          "Identifier": {
+            "PURL": "pkg:apk/alpine/busybox@1.38.0-r13?arch=x86_64&distro=3.25.1",
+            "UID": "ae749324ba142f77"
+          },
+          "Version": "1.38.0-r13",
+          "Arch": "x86_64",
+          "SrcName": "busybox",
+          "SrcVersion": "1.38.0-r13",
+          "Licenses": [
+            "GPL-2.0-only"
+          ],
+          "Maintainer": "Sören Tempel <soeren+alpine@soeren-tempel.net>",
+          "DependsOn": [
+            "musl@1.2.6-r7"
+          ],
+          "Layer": {
+            "DiffID": "sha256:116bb17b77bce503df79970c3a11481c4c162a441f2ac2c7ed0baf4b197d1fb5"
+          },
+          "Digest": "sha1:5ac4d0a4ada869d49931e04c33f9d80aafa2641a",
+          "InstalledFiles": [
+            "bin/busybox",
+            "etc/securetty",
+            "etc/busybox-paths.d/busybox",
+            "etc/logrotate.d/acpid",
+            "etc/network/if-up.d/dad",
+            "etc/udhcpc/udhcpc.conf",
+            "usr/share/udhcpc/default.script"
+          ],
+          "AnalyzedBy": "apk"
+        },
+        {
+          "ID": "busybox-binsh@1.38.0-r13",
+          "Name": "busybox-binsh",
+          "Identifier": {
+            "PURL": "pkg:apk/alpine/busybox-binsh@1.38.0-r13?arch=x86_64&distro=3.25.1",
+            "UID": "74a107867a53044c"
+          },
+          "Version": "1.38.0-r13",
+          "Arch": "x86_64",
+          "SrcName": "busybox",
+          "SrcVersion": "1.38.0-r13",
+          "Licenses": [
+            "GPL-2.0-only"
+          ],
+          "Maintainer": "Sören Tempel <soeren+alpine@soeren-tempel.net>",
+          "DependsOn": [
+            "busybox@1.38.0-r13"
+          ],
+          "Layer": {
+            "DiffID": "sha256:116bb17b77bce503df79970c3a11481c4c162a441f2ac2c7ed0baf4b197d1fb5"
+          },
+          "Digest": "sha1:392703ad570e4158d19f32f0b7623ccb84298aeb",
+          "InstalledFiles": [
+            "bin/sh"
+          ],
+          "AnalyzedBy": "apk"
+        },
+        {
+          "ID": "ca-certificates-bundle@20261020-r0",
+          "Name": "ca-certificates-bundle",
+          "Identifier": {
+            "PURL": "pkg:apk/alpine/ca-certificates-bundle@20261020-r0?arch=x86_64&distro=3.25.1",
+            "UID": "878ec1b33bf94025"
+          },
+          "Version": "20261020-r0",
+          "Arch": "x86_64",
+          "SrcName": "ca-certificates",
+          "SrcVersion": "20261020-r0",
+          "Licenses": [
+            "MPL-2.0",
+            "MIT"
+          ],
+          "Maintainer": "Natanael Copa <ncopa@alpinelinux.org>",
+          "Layer": {
+            "DiffID": "sha256:192ef72f2d77ba1ab2ecf129e48326122398b53a3b67f8b5301e97c807a02eb3"
+          },
+          "Digest": "sha1:68129f34d877aef92a1a492c76cc8b5d0d71eef4",
+          "InstalledFiles": [
+            "etc/ssl/cert.pem",
+            "etc/ssl/certs/ca-certificates.crt",
+            "etc/ssl1.1/cert.pem",
+            "etc/ssl1.1/certs"
+          ],
+          "AnalyzedBy": "apk"
+        },
+        {
+          "ID": "gmp@6.3.0-r4",
+          "Name": "gmp",
+          "Identifier": {
+            "PURL": "pkg:apk/alpine/gmp@6.3.0-r4?arch=x86_64&distro=3.25.1",
+            "UID": "b46e91cdcabf3f4"
+          },
+          "Version": "6.3.0-r4",
+          "Arch": "x86_64",
+          "SrcName": "gmp",
+          "SrcVersion": "6.3.0-r4",
+          "Licenses": [
+            "LGPL-3.0-or-later",
+            "GPL-2.0-or-later"
+          ],
+          "Maintainer": "Natanael Copa <ncopa@alpinelinux.org>",
+          "DependsOn": [
+            "musl@1.2.6-r7"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "Digest": "sha1:d20d3af77285f9946bad2ed2d5e640218dcffa7c",
+          "InstalledFiles": [
+            "usr/lib/libgmp.so.10",
+            "usr/lib/libgmp.so.10.5.0"
+          ],
+          "AnalyzedBy": "apk"
+        },
+        {
+          "ID": "libapk@3.0.12-r0",
+          "Name": "libapk",
+          "Identifier": {
+            "PURL": "pkg:apk/alpine/libapk@3.0.12-r0?arch=x86_64&distro=3.25.1",
+            "UID": "5a4eaf6336e514c7"
+          },
+          "Version": "3.0.12-r0",
+          "Arch": "x86_64",
+          "SrcName": "apk-tools",
+          "SrcVersion": "3.0.12-r0",
+          "Licenses": [
+            "GPL-2.0-only"
+          ],
+          "Maintainer": "Natanael Copa <ncopa@alpinelinux.org>",
+          "DependsOn": [
+            "libcrypto3@3.5.10-r0",
+            "libssl3@3.5.10-r0",
+            "musl@1.2.6-r7",
+            "zlib@1.4-r0"
+          ],
+          "Layer": {
+            "DiffID": "sha256:192ef72f2d77ba1ab2ecf129e48326122398b53a3b67f8b5301e97c807a02eb3"
+          },
+          "Digest": "sha1:e1abe978c99bc882fcd6a49e66ccafdb6ff85b88",
+          "InstalledFiles": [
+            "usr/lib/libapk.so.3.0.0"
+          ],
+          "AnalyzedBy": "apk"
+        },
+        {
+          "ID": "libcrypto3@3.5.10-r0",
+          "Name": "libcrypto3",
+          "Identifier": {
+            "PURL": "pkg:apk/alpine/libcrypto3@3.5.10-r0?arch=x86_64&distro=3.25.1",
+            "UID": "5dff0c598b069eab"
+          },
+          "Version": "3.5.10-r0",
+          "Arch": "x86_64",
+          "SrcName": "openssl",
+          "SrcVersion": "3.5.10-r0",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Maintainer": "Natanael Copa <ncopa@alpinelinux.org>",
+          "DependsOn": [
+            "musl@1.2.6-r7"
+          ],
+          "Layer": {
+            "DiffID": "sha256:192ef72f2d77ba1ab2ecf129e48326122398b53a3b67f8b5301e97c807a02eb3"
+          },
+          "Digest": "sha1:465f072d9edb2ea7b37966fa9b9fd59e444bf728",
+          "InstalledFiles": [
+            "etc/ssl/ct_log_list.cnf",
+            "etc/ssl/ct_log_list.cnf.dist",
+            "etc/ssl/openssl.cnf",
+            "etc/ssl/openssl.cnf.dist",
+            "usr/lib/libcrypto.so.3",
+            "usr/lib/engines-3/afalg.so",
+            "usr/lib/engines-3/capi.so",
+            "usr/lib/engines-3/loader_attic.so",
+            "usr/lib/engines-3/padlock.so",
+            "usr/lib/ossl-modules/legacy.so"
+          ],
+          "AnalyzedBy": "apk"
+        },
+        {
+          "ID": "libffi@3.8.3-r0",
+          "Name": "libffi",
+          "Identifier": {
+            "PURL": "pkg:apk/alpine/libffi@3.8.3-r0?arch=x86_64&distro=3.25.1",
+            "UID": "a7029ceb3f2a1d3e"
+          },
+          "Version": "3.8.3-r0",
+          "Arch": "x86_64",
+          "SrcName": "libffi",
+          "SrcVersion": "3.8.3-r0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Maintainer": "Natanael Copa <ncopa@alpinelinux.org>",
+          "DependsOn": [
+            "musl@1.2.6-r7"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "Digest": "sha1:a6bebc5216ac6b9ddef1d23cb3c454f4af0bad5f",
+          "InstalledFiles": [
+            "usr/lib/libffi.so.8",
+            "usr/lib/libffi.so.8.5.3"
+          ],
+          "AnalyzedBy": "apk"
+        },
+        {
+          "ID": "libgcc@15.2.0-r9",
+          "Name": "libgcc",
+          "Identifier": {
+            "PURL": "pkg:apk/alpine/libgcc@15.2.0-r9?arch=x86_64&distro=3.25.1",
+            "UID": "65a6a22c29473190"
+          },
+          "Version": "15.2.0-r9",
+          "Arch": "x86_64",
+          "SrcName": "gcc",
+          "SrcVersion": "15.2.0-r9",
+          "Licenses": [
+            "GPL-2.0-or-later",
+            "LGPL-2.1-or-later"
+          ],
+          "Maintainer": "Ariadne Conill <ariadne@dereferenced.org>",
+          "DependsOn": [
+            "musl@1.2.6-r7"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "Digest": "sha1:7cd5eadaf2979e75d96db290f3540224fd6483cb",
+          "InstalledFiles": [
+            "usr/lib/libgcc_s.so.1"
+          ],
+          "AnalyzedBy": "apk"
+        },
+        {
+          "ID": "libssl3@3.5.10-r0",
+          "Name": "libssl3",
+          "Identifier": {
+            "PURL": "pkg:apk/alpine/libssl3@3.5.10-r0?arch=x86_64&distro=3.25.1",
+            "UID": "ead267667743fd1d"
+          },
+          "Version": "3.5.10-r0",
+          "Arch": "x86_64",
+          "SrcName": "openssl",
+          "SrcVersion": "3.5.10-r0",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Maintainer": "Natanael Copa <ncopa@alpinelinux.org>",
+          "DependsOn": [
+            "libcrypto3@3.5.10-r0",
+            "musl@1.2.6-r7"
+          ],
+          "Layer": {
+            "DiffID": "sha256:192ef72f2d77ba1ab2ecf129e48326122398b53a3b67f8b5301e97c807a02eb3"
+          },
+          "Digest": "sha1:c22e9ef50da3c23ca3f7e32a25adf43b6ac7b4ef",
+          "InstalledFiles": [
+            "usr/lib/libssl.so.3"
+          ],
+          "AnalyzedBy": "apk"
+        },
+        {
+          "ID": "musl@1.2.6-r7",
+          "Name": "musl",
+          "Identifier": {
+            "PURL": "pkg:apk/alpine/musl@1.2.6-r7?arch=x86_64&distro=3.25.1",
+            "UID": "482ab295fcdbd5d7"
+          },
+          "Version": "1.2.6-r7",
+          "Arch": "x86_64",
+          "SrcName": "musl",
+          "SrcVersion": "1.2.6-r7",
+          "Licenses": [
+            "MIT"
+          ],
+          "Maintainer": "Natanael Copa <ncopa@alpinelinux.org>",
+          "Layer": {
+            "DiffID": "sha256:192ef72f2d77ba1ab2ecf129e48326122398b53a3b67f8b5301e97c807a02eb3"
+          },
+          "Digest": "sha1:54f2e126512cd7a825b773d5c2c9fc02665bd4e2",
+          "InstalledFiles": [
+            "lib/ld-musl-x86_64.so.1",
+            "lib/libc.musl-x86_64.so.1"
+          ],
+          "AnalyzedBy": "apk"
+        },
+        {
+          "ID": "musl-utils@1.2.6-r7",
+          "Name": "musl-utils",
+          "Identifier": {
+            "PURL": "pkg:apk/alpine/musl-utils@1.2.6-r7?arch=x86_64&distro=3.25.1",
+            "UID": "d001f8a8df02b59"
+          },
+          "Version": "1.2.6-r7",
+          "Arch": "x86_64",
+          "SrcName": "musl",
+          "SrcVersion": "1.2.6-r7",
+          "Licenses": [
+            "MIT",
+            "BSD-2-Clause",
+            "GPL-2.0-or-later"
+          ],
+          "Maintainer": "Natanael Copa <ncopa@alpinelinux.org>",
+          "DependsOn": [
+            "musl@1.2.6-r7",
+            "scanelf@1.3.11-r0"
+          ],
+          "Layer": {
+            "DiffID": "sha256:192ef72f2d77ba1ab2ecf129e48326122398b53a3b67f8b5301e97c807a02eb3"
+          },
+          "Digest": "sha1:3ea034ccf2c33a9112c460c7dbf56e8c4b42071e",
+          "InstalledFiles": [
+            "sbin/ldconfig",
+            "usr/bin/getconf",
+            "usr/bin/getent",
+            "usr/bin/iconv",
+            "usr/bin/ldd"
+          ],
+          "AnalyzedBy": "apk"
+        },
+        {
+          "ID": "scanelf@1.3.11-r0",
+          "Name": "scanelf",
+          "Identifier": {
+            "PURL": "pkg:apk/alpine/scanelf@1.3.11-r0?arch=x86_64&distro=3.25.1",
+            "UID": "82516a0e507f3a6f"
+          },
+          "Version": "1.3.11-r0",
+          "Arch": "x86_64",
+          "SrcName": "pax-utils",
+          "SrcVersion": "1.3.11-r0",
+          "Licenses": [
+            "GPL-2.0-only"
+          ],
+          "Maintainer": "Natanael Copa <ncopa@alpinelinux.org>",
+          "DependsOn": [
+            "musl@1.2.6-r7"
+          ],
+          "Layer": {
+            "DiffID": "sha256:192ef72f2d77ba1ab2ecf129e48326122398b53a3b67f8b5301e97c807a02eb3"
+          },
+          "Digest": "sha1:b61eb30bd4209faea2ce0dd02b42f27c01c10e76",
+          "InstalledFiles": [
+            "usr/bin/scanelf"
+          ],
+          "AnalyzedBy": "apk"
+        },
+        {
+          "ID": "ssl_client@1.38.0-r13",
+          "Name": "ssl_client",
+          "Identifier": {
+            "PURL": "pkg:apk/alpine/ssl_client@1.38.0-r13?arch=x86_64&distro=3.25.1",
+            "UID": "b22a24ebd91bcb2b"
+          },
+          "Version": "1.38.0-r13",
+          "Arch": "x86_64",
+          "SrcName": "busybox",
+          "SrcVersion": "1.38.0-r13",
+          "Licenses": [
+            "GPL-2.0-only"
+          ],
+          "Maintainer": "Sören Tempel <soeren+alpine@soeren-tempel.net>",
+          "DependsOn": [
+            "libcrypto3@3.5.10-r0",
+            "libssl3@3.5.10-r0",
+            "musl@1.2.6-r7"
+          ],
+          "Layer": {
+            "DiffID": "sha256:116bb17b77bce503df79970c3a11481c4c162a441f2ac2c7ed0baf4b197d1fb5"
+          },
+          "Digest": "sha1:1fa989c73cce50439385edede52e2125a3eac213",
+          "InstalledFiles": [
+            "usr/bin/ssl_client"
+          ],
+          "AnalyzedBy": "apk"
+        },
+        {
+          "ID": "yaml@0.2.7-r0",
+          "Name": "yaml",
+          "Identifier": {
+            "PURL": "pkg:apk/alpine/yaml@0.2.7-r0?arch=x86_64&distro=3.25.1",
+            "UID": "d4c32fc9f38b5922"
+          },
+          "Version": "0.2.7-r0",
+          "Arch": "x86_64",
+          "SrcName": "yaml",
+          "SrcVersion": "0.2.7-r0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Maintainer": "Natanael Copa <ncopa@alpinelinux.org>",
+          "DependsOn": [
+            "musl@1.2.6-r7"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "Digest": "sha1:11a53d0f53ec4794f614015032af3de8cfd857d5",
+          "InstalledFiles": [
+            "usr/lib/libyaml-0.so.2",
+            "usr/lib/libyaml-0.so.2.0.11"
+          ],
+          "AnalyzedBy": "apk"
+        },
+        {
+          "ID": "zlib@1.4-r0",
+          "Name": "zlib",
+          "Identifier": {
+            "PURL": "pkg:apk/alpine/zlib@1.4-r0?arch=x86_64&distro=3.25.1",
+            "UID": "8c421ff14ef2d1aa"
+          },
+          "Version": "1.4-r0",
+          "Arch": "x86_64",
+          "SrcName": "zlib",
+          "SrcVersion": "1.4-r0",
+          "Licenses": [
+            "Zlib"
+          ],
+          "Maintainer": "Natanael Copa <ncopa@alpinelinux.org>",
+          "DependsOn": [
+            "musl@1.2.6-r7"
+          ],
+          "Layer": {
+            "DiffID": "sha256:192ef72f2d77ba1ab2ecf129e48326122398b53a3b67f8b5301e97c807a02eb3"
+          },
+          "Digest": "sha1:a831b62540dab4546b2d6b33571dec53ea37f10a",
+          "InstalledFiles": [
+            "usr/lib/libz.so.1",
+            "usr/lib/libz.so.1.4"
+          ],
+          "AnalyzedBy": "apk"
+        }
+      ]
+    },
+    {
+      "Target": "Ruby",
+      "Class": "lang-pkgs",
+      "Type": "gemspec",
+      "Packages": [
+        {
+          "Name": "abbrev",
+          "Identifier": {
+            "PURL": "pkg:gem/abbrev@0.1.2",
+            "UID": "77a8a467ac9ca1f5"
+          },
+          "Version": "0.1.2",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/abbrev-0.1.2.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "base64",
+          "Identifier": {
+            "PURL": "pkg:gem/base64@0.3.0",
+            "UID": "601eda8db28aa72c"
+          },
+          "Version": "0.3.0",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/base64-0.3.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "benchmark",
+          "Identifier": {
+            "PURL": "pkg:gem/benchmark@0.5.0",
+            "UID": "1139a229f843b809"
+          },
+          "Version": "0.5.0",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/benchmark-0.5.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "bigdecimal",
+          "Identifier": {
+            "PURL": "pkg:gem/bigdecimal@4.0.1",
+            "UID": "7e6f1378bc8ee33a"
+          },
+          "Version": "4.0.1",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/bigdecimal-4.0.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "bundler",
+          "Identifier": {
+            "PURL": "pkg:gem/bundler@4.0.20",
+            "UID": "cccc2c9d0b20fcfc"
+          },
+          "Version": "4.0.20",
+          "Licenses": [
+            "MIT"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/bundler-4.0.20.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "bundler",
+          "Identifier": {
+            "PURL": "pkg:gem/bundler@4.0.9",
+            "UID": "ce8761d7a83fa225"
+          },
+          "Version": "4.0.9",
+          "Licenses": [
+            "MIT"
+          ],
+          "Layer": {
+            "DiffID": "sha256:897f8579dcd6468ae9f1ba2c29797d846037f6f3595f8fcf91b7e4c19d330dc9"
+          },
+          "FilePath": "usr/local/bundle/specifications/bundler-4.0.9.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "csv",
+          "Identifier": {
+            "PURL": "pkg:gem/csv@3.3.5",
+            "UID": "c029cb1291e608a8"
+          },
+          "Version": "3.3.5",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/csv-3.3.5.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "csv",
+          "Identifier": {
+            "PURL": "pkg:gem/csv@3.3.7",
+            "UID": "f66f88506f28795f"
+          },
+          "Version": "3.3.7",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:897f8579dcd6468ae9f1ba2c29797d846037f6f3595f8fcf91b7e4c19d330dc9"
+          },
+          "FilePath": "usr/local/bundle/specifications/csv-3.3.7.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "date",
+          "Identifier": {
+            "PURL": "pkg:gem/date@3.5.1",
+            "UID": "419123e98292e31d"
+          },
+          "Version": "3.5.1",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/date-3.5.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "date",
+          "Identifier": {
+            "PURL": "pkg:gem/date@3.6.0",
+            "UID": "ea86bd8374308078"
+          },
+          "Version": "3.6.0",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:897f8579dcd6468ae9f1ba2c29797d846037f6f3595f8fcf91b7e4c19d330dc9"
+          },
+          "FilePath": "usr/local/bundle/specifications/date-3.6.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "debug",
+          "Identifier": {
+            "PURL": "pkg:gem/debug@1.11.1",
+            "UID": "f6d27710564c8cfc"
+          },
+          "Version": "1.11.1",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/debug-1.11.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "delegate",
+          "Identifier": {
+            "PURL": "pkg:gem/delegate@0.6.1",
+            "UID": "2c030fe1d620dc7c"
+          },
+          "Version": "0.6.1",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/delegate-0.6.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "did_you_mean",
+          "Identifier": {
+            "PURL": "pkg:gem/did_you_mean@2.0.0",
+            "UID": "66afa7c972565108"
+          },
+          "Version": "2.0.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/did_you_mean-2.0.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "digest",
+          "Identifier": {
+            "PURL": "pkg:gem/digest@3.2.1",
+            "UID": "f84592d219d0ce95"
+          },
+          "Version": "3.2.1",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/digest-3.2.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "drb",
+          "Identifier": {
+            "PURL": "pkg:gem/drb@2.2.3",
+            "UID": "b86c488fe4362b9a"
+          },
+          "Version": "2.2.3",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/drb-2.2.3.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "english",
+          "Identifier": {
+            "PURL": "pkg:gem/english@0.8.1",
+            "UID": "28700c27429bf127"
+          },
+          "Version": "0.8.1",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/english-0.8.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "erb",
+          "Identifier": {
+            "PURL": "pkg:gem/erb@6.0.7",
+            "UID": "24cc13b6260c172a"
+          },
+          "Version": "6.0.7",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/erb-6.0.7.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "erb",
+          "Identifier": {
+            "PURL": "pkg:gem/erb@6.1.0",
+            "UID": "7bb459e83e74bac1"
+          },
+          "Version": "6.1.0",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:897f8579dcd6468ae9f1ba2c29797d846037f6f3595f8fcf91b7e4c19d330dc9"
+          },
+          "FilePath": "usr/local/bundle/specifications/erb-6.1.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "error_highlight",
+          "Identifier": {
+            "PURL": "pkg:gem/error_highlight@0.7.2",
+            "UID": "b65c1bb40df477d8"
+          },
+          "Version": "0.7.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/error_highlight-0.7.2.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "etc",
+          "Identifier": {
+            "PURL": "pkg:gem/etc@1.4.6",
+            "UID": "725d8c6852282c25"
+          },
+          "Version": "1.4.6",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/etc-1.4.6.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "fcntl",
+          "Identifier": {
+            "PURL": "pkg:gem/fcntl@1.3.0",
+            "UID": "20198af8f76bf127"
+          },
+          "Version": "1.3.0",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/fcntl-1.3.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "fiddle",
+          "Identifier": {
+            "PURL": "pkg:gem/fiddle@1.1.8",
+            "UID": "91c9443ec6ce9ce2"
+          },
+          "Version": "1.1.8",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/fiddle-1.1.8.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "fileutils",
+          "Identifier": {
+            "PURL": "pkg:gem/fileutils@1.8.0",
+            "UID": "5edba2a682ea4b94"
+          },
+          "Version": "1.8.0",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/fileutils-1.8.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "find",
+          "Identifier": {
+            "PURL": "pkg:gem/find@0.2.0",
+            "UID": "817d2d726d99c667"
+          },
+          "Version": "0.2.0",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/find-0.2.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "forwardable",
+          "Identifier": {
+            "PURL": "pkg:gem/forwardable@1.4.0",
+            "UID": "8109b202e15a8877"
+          },
+          "Version": "1.4.0",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/forwardable-1.4.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "getoptlong",
+          "Identifier": {
+            "PURL": "pkg:gem/getoptlong@0.2.1",
+            "UID": "9290a3e79e8cc70f"
+          },
+          "Version": "0.2.1",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/getoptlong-0.2.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "io-console",
+          "Identifier": {
+            "PURL": "pkg:gem/io-console@0.8.2",
+            "UID": "20dda2247b696af9"
+          },
+          "Version": "0.8.2",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/io-console-0.8.2.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "io-nonblock",
+          "Identifier": {
+            "PURL": "pkg:gem/io-nonblock@0.3.2",
+            "UID": "dbba78149a58b73e"
+          },
+          "Version": "0.3.2",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/io-nonblock-0.3.2.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "io-wait",
+          "Identifier": {
+            "PURL": "pkg:gem/io-wait@0.4.0",
+            "UID": "1c709de17cf67f91"
+          },
+          "Version": "0.4.0",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/io-wait-0.4.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "ipaddr",
+          "Identifier": {
+            "PURL": "pkg:gem/ipaddr@1.2.8",
+            "UID": "19f71005b0d1703c"
+          },
+          "Version": "1.2.8",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/ipaddr-1.2.8.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "irb",
+          "Identifier": {
+            "PURL": "pkg:gem/irb@1.16.0",
+            "UID": "b2e15c427ee71e26"
+          },
+          "Version": "1.16.0",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/irb-1.16.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "json",
+          "Identifier": {
+            "PURL": "pkg:gem/json@2.18.3",
+            "UID": "d7cd470524572d37"
+          },
+          "Version": "2.18.3",
+          "Licenses": [
+            "Ruby"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/json-2.18.3.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "json",
+          "Identifier": {
+            "PURL": "pkg:gem/json@3.3.1",
+            "UID": "2a773fd68023bc56"
+          },
+          "Version": "3.3.1",
+          "Licenses": [
+            "Ruby"
+          ],
+          "Layer": {
+            "DiffID": "sha256:897f8579dcd6468ae9f1ba2c29797d846037f6f3595f8fcf91b7e4c19d330dc9"
+          },
+          "FilePath": "usr/local/bundle/specifications/json-3.3.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "logger",
+          "Identifier": {
+            "PURL": "pkg:gem/logger@1.7.0",
+            "UID": "b201a2871b4ae5e8"
+          },
+          "Version": "1.7.0",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/logger-1.7.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "matrix",
+          "Identifier": {
+            "PURL": "pkg:gem/matrix@0.4.3",
+            "UID": "68fb13d9d22119b4"
+          },
+          "Version": "0.4.3",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/matrix-0.4.3.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "minitest",
+          "Identifier": {
+            "PURL": "pkg:gem/minitest@6.0.0",
+            "UID": "a7096db4ed782c0f"
+          },
+          "Version": "6.0.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/minitest-6.0.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "mustermann",
+          "Identifier": {
+            "PURL": "pkg:gem/mustermann@3.1.1",
+            "UID": "6ce97644283475f9"
+          },
+          "Version": "3.1.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Layer": {
+            "DiffID": "sha256:897f8579dcd6468ae9f1ba2c29797d846037f6f3595f8fcf91b7e4c19d330dc9"
+          },
+          "FilePath": "usr/local/bundle/specifications/mustermann-3.1.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "mutex_m",
+          "Identifier": {
+            "PURL": "pkg:gem/mutex_m@0.3.0",
+            "UID": "e06ac7f2ac8a5ddf"
+          },
+          "Version": "0.3.0",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/mutex_m-0.3.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "net-ftp",
+          "Identifier": {
+            "PURL": "pkg:gem/net-ftp@0.3.9",
+            "UID": "87239789edc83c10"
+          },
+          "Version": "0.3.9",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/net-ftp-0.3.9.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "net-http",
+          "Identifier": {
+            "PURL": "pkg:gem/net-http@0.9.1",
+            "UID": "a356a9de2eeab2a"
+          },
+          "Version": "0.9.1",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/net-http-0.9.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "net-imap",
+          "Identifier": {
+            "PURL": "pkg:gem/net-imap@0.6.4.1",
+            "UID": "2481ed0b0ba2b721"
+          },
+          "Version": "0.6.4.1",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/net-imap-0.6.4.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "net-imap",
+          "Identifier": {
+            "PURL": "pkg:gem/net-imap@0.6.8",
+            "UID": "bf348270b5c09c96"
+          },
+          "Version": "0.6.8",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:897f8579dcd6468ae9f1ba2c29797d846037f6f3595f8fcf91b7e4c19d330dc9"
+          },
+          "FilePath": "usr/local/bundle/specifications/net-imap-0.6.8.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "net-pop",
+          "Identifier": {
+            "PURL": "pkg:gem/net-pop@0.1.2",
+            "UID": "3faaf1758107408"
+          },
+          "Version": "0.1.2",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/net-pop-0.1.2.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "net-protocol",
+          "Identifier": {
+            "PURL": "pkg:gem/net-protocol@0.2.2",
+            "UID": "8e81a16f56a1ec8f"
+          },
+          "Version": "0.2.2",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/net-protocol-0.2.2.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "net-protocol",
+          "Identifier": {
+            "PURL": "pkg:gem/net-protocol@0.4.0",
+            "UID": "901b8969ac59958c"
+          },
+          "Version": "0.4.0",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:897f8579dcd6468ae9f1ba2c29797d846037f6f3595f8fcf91b7e4c19d330dc9"
+          },
+          "FilePath": "usr/local/bundle/specifications/net-protocol-0.4.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "net-smtp",
+          "Identifier": {
+            "PURL": "pkg:gem/net-smtp@0.5.1",
+            "UID": "41fe55d0eb4ecec"
+          },
+          "Version": "0.5.1",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/net-smtp-0.5.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "nio4r",
+          "Identifier": {
+            "PURL": "pkg:gem/nio4r@2.7.5",
+            "UID": "86fc9ed8d40b87e7"
+          },
+          "Version": "2.7.5",
+          "Licenses": [
+            "MIT",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:897f8579dcd6468ae9f1ba2c29797d846037f6f3595f8fcf91b7e4c19d330dc9"
+          },
+          "FilePath": "usr/local/bundle/specifications/nio4r-2.7.5.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "nkf",
+          "Identifier": {
+            "PURL": "pkg:gem/nkf@0.2.0",
+            "UID": "d139d29516975f95"
+          },
+          "Version": "0.2.0",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/nkf-0.2.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "observer",
+          "Identifier": {
+            "PURL": "pkg:gem/observer@0.1.2",
+            "UID": "70fd109739e82bfa"
+          },
+          "Version": "0.1.2",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/observer-0.1.2.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "open-uri",
+          "Identifier": {
+            "PURL": "pkg:gem/open-uri@0.5.0",
+            "UID": "8e64cd311de8a9db"
+          },
+          "Version": "0.5.0",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/open-uri-0.5.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "open3",
+          "Identifier": {
+            "PURL": "pkg:gem/open3@0.2.1",
+            "UID": "d3eb9470a84bd389"
+          },
+          "Version": "0.2.1",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/open3-0.2.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "openssl",
+          "Identifier": {
+            "PURL": "pkg:gem/openssl@4.0.2",
+            "UID": "187095f32d794633"
+          },
+          "Version": "4.0.2",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/openssl-4.0.2.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "optparse",
+          "Identifier": {
+            "PURL": "pkg:gem/optparse@0.8.1",
+            "UID": "46090ed18bdf345f"
+          },
+          "Version": "0.8.1",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/optparse-0.8.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "ostruct",
+          "Identifier": {
+            "PURL": "pkg:gem/ostruct@0.6.3",
+            "UID": "ed67587a58fbdb03"
+          },
+          "Version": "0.6.3",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/ostruct-0.6.3.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "power_assert",
+          "Identifier": {
+            "PURL": "pkg:gem/power_assert@3.0.1",
+            "UID": "ed6bc398cbd2da43"
+          },
+          "Version": "3.0.1",
+          "Licenses": [
+            "BSD-2-Clause",
+            "Ruby"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/power_assert-3.0.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "pp",
+          "Identifier": {
+            "PURL": "pkg:gem/pp@0.6.3",
+            "UID": "5216ad52c8d26c7e"
+          },
+          "Version": "0.6.3",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/pp-0.6.3.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "prettyprint",
+          "Identifier": {
+            "PURL": "pkg:gem/prettyprint@0.2.0",
+            "UID": "16e0431b2100049d"
+          },
+          "Version": "0.2.0",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/prettyprint-0.2.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "prime",
+          "Identifier": {
+            "PURL": "pkg:gem/prime@0.1.4",
+            "UID": "b89cef4f63bb9342"
+          },
+          "Version": "0.1.4",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/prime-0.1.4.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "prism",
+          "Identifier": {
+            "PURL": "pkg:gem/prism@1.8.2",
+            "UID": "9e365afd8f0cb497"
+          },
+          "Version": "1.8.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/prism-1.8.2.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "pstore",
+          "Identifier": {
+            "PURL": "pkg:gem/pstore@0.2.1",
+            "UID": "604287ed8c3fa601"
+          },
+          "Version": "0.2.1",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/pstore-0.2.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "psych",
+          "Identifier": {
+            "PURL": "pkg:gem/psych@5.3.1",
+            "UID": "d5c894cf43271e2f"
+          },
+          "Version": "5.3.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/psych-5.3.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "puma",
+          "Identifier": {
+            "PURL": "pkg:gem/puma@8.2.0",
+            "UID": "690c6471427df5a5"
+          },
+          "Version": "8.2.0",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:897f8579dcd6468ae9f1ba2c29797d846037f6f3595f8fcf91b7e4c19d330dc9"
+          },
+          "FilePath": "usr/local/bundle/specifications/puma-8.2.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "racc",
+          "Identifier": {
+            "PURL": "pkg:gem/racc@1.8.1",
+            "UID": "d1abf661c1002b1f"
+          },
+          "Version": "1.8.1",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/racc-1.8.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "rack",
+          "Identifier": {
+            "PURL": "pkg:gem/rack@3.2.9",
+            "UID": "cb047e8adff94d82"
+          },
+          "Version": "3.2.9",
+          "Licenses": [
+            "MIT"
+          ],
+          "Layer": {
+            "DiffID": "sha256:897f8579dcd6468ae9f1ba2c29797d846037f6f3595f8fcf91b7e4c19d330dc9"
+          },
+          "FilePath": "usr/local/bundle/specifications/rack-3.2.9.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "rack-protection",
+          "Identifier": {
+            "PURL": "pkg:gem/rack-protection@4.2.2",
+            "UID": "788c93277a6fd863"
+          },
+          "Version": "4.2.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Layer": {
+            "DiffID": "sha256:897f8579dcd6468ae9f1ba2c29797d846037f6f3595f8fcf91b7e4c19d330dc9"
+          },
+          "FilePath": "usr/local/bundle/specifications/rack-protection-4.2.2.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "rack-session",
+          "Identifier": {
+            "PURL": "pkg:gem/rack-session@2.1.2",
+            "UID": "7a8428d268289c9"
+          },
+          "Version": "2.1.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Layer": {
+            "DiffID": "sha256:897f8579dcd6468ae9f1ba2c29797d846037f6f3595f8fcf91b7e4c19d330dc9"
+          },
+          "FilePath": "usr/local/bundle/specifications/rack-session-2.1.2.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "rackup",
+          "Identifier": {
+            "PURL": "pkg:gem/rackup@2.3.1",
+            "UID": "66e6f4d8c920dfc7"
+          },
+          "Version": "2.3.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Layer": {
+            "DiffID": "sha256:897f8579dcd6468ae9f1ba2c29797d846037f6f3595f8fcf91b7e4c19d330dc9"
+          },
+          "FilePath": "usr/local/bundle/specifications/rackup-2.3.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "rake",
+          "Identifier": {
+            "PURL": "pkg:gem/rake@13.3.1",
+            "UID": "a6a8d94c6719cb82"
+          },
+          "Version": "13.3.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/rake-13.3.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "rbs",
+          "Identifier": {
+            "PURL": "pkg:gem/rbs@3.10.0",
+            "UID": "fdc8ebb1e44119ec"
+          },
+          "Version": "3.10.0",
+          "Licenses": [
+            "BSD-2-Clause",
+            "Ruby"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/rbs-3.10.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "rdoc",
+          "Identifier": {
+            "PURL": "pkg:gem/rdoc@7.0.4",
+            "UID": "8c1c06a98b42facb"
+          },
+          "Version": "7.0.4",
+          "Licenses": [
+            "Ruby"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/rdoc-7.0.4.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "readline",
+          "Identifier": {
+            "PURL": "pkg:gem/readline@0.0.4",
+            "UID": "6afa79fd794ec5ce"
+          },
+          "Version": "0.0.4",
+          "Licenses": [
+            "Ruby"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/readline-0.0.4.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "reline",
+          "Identifier": {
+            "PURL": "pkg:gem/reline@0.6.3",
+            "UID": "c1b5821826f6bce7"
+          },
+          "Version": "0.6.3",
+          "Licenses": [
+            "Ruby"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/reline-0.6.3.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "repl_type_completor",
+          "Identifier": {
+            "PURL": "pkg:gem/repl_type_completor@0.1.12",
+            "UID": "e044da1058b7a0e"
+          },
+          "Version": "0.1.12",
+          "Licenses": [
+            "MIT"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/repl_type_completor-0.1.12.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "resolv",
+          "Identifier": {
+            "PURL": "pkg:gem/resolv@0.7.2",
+            "UID": "53c4640fcc79fd5"
+          },
+          "Version": "0.7.2",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/resolv-0.7.2.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "resolv",
+          "Identifier": {
+            "PURL": "pkg:gem/resolv@0.8.2",
+            "UID": "1a8d8d2acea0ab6d"
+          },
+          "Version": "0.8.2",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:897f8579dcd6468ae9f1ba2c29797d846037f6f3595f8fcf91b7e4c19d330dc9"
+          },
+          "FilePath": "usr/local/bundle/specifications/resolv-0.8.2.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "resolv-replace",
+          "Identifier": {
+            "PURL": "pkg:gem/resolv-replace@0.1.1",
+            "UID": "f97c91ac0193a761"
+          },
+          "Version": "0.1.1",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/resolv-replace-0.1.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "rexml",
+          "Identifier": {
+            "PURL": "pkg:gem/rexml@3.4.4",
+            "UID": "a5d43a506777ce8e"
+          },
+          "Version": "3.4.4",
+          "Licenses": [
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/rexml-3.4.4.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "rinda",
+          "Identifier": {
+            "PURL": "pkg:gem/rinda@0.2.0",
+            "UID": "852646c1985a82df"
+          },
+          "Version": "0.2.0",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/rinda-0.2.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "rss",
+          "Identifier": {
+            "PURL": "pkg:gem/rss@0.3.2",
+            "UID": "53b0f41ed2885666"
+          },
+          "Version": "0.3.2",
+          "Licenses": [
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/rss-0.3.2.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "ruby2_keywords",
+          "Identifier": {
+            "PURL": "pkg:gem/ruby2_keywords@0.0.5",
+            "UID": "6019bc93c4fd8807"
+          },
+          "Version": "0.0.5",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/ruby2_keywords-0.0.5.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "securerandom",
+          "Identifier": {
+            "PURL": "pkg:gem/securerandom@0.4.1",
+            "UID": "27664af6f5506041"
+          },
+          "Version": "0.4.1",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/securerandom-0.4.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "shellwords",
+          "Identifier": {
+            "PURL": "pkg:gem/shellwords@0.2.2",
+            "UID": "b3c9536d3b1b0a6e"
+          },
+          "Version": "0.2.2",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/shellwords-0.2.2.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "sinatra",
+          "Identifier": {
+            "PURL": "pkg:gem/sinatra@4.2.2",
+            "UID": "51ddb2c53a72ac3c"
+          },
+          "Version": "4.2.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Layer": {
+            "DiffID": "sha256:897f8579dcd6468ae9f1ba2c29797d846037f6f3595f8fcf91b7e4c19d330dc9"
+          },
+          "FilePath": "usr/local/bundle/specifications/sinatra-4.2.2.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "singleton",
+          "Identifier": {
+            "PURL": "pkg:gem/singleton@0.3.0",
+            "UID": "543ab746af003e3b"
+          },
+          "Version": "0.3.0",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/singleton-0.3.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "stringio",
+          "Identifier": {
+            "PURL": "pkg:gem/stringio@3.2.0",
+            "UID": "5547b6963bbe6c8b"
+          },
+          "Version": "3.2.0",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/stringio-3.2.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "strscan",
+          "Identifier": {
+            "PURL": "pkg:gem/strscan@3.1.6",
+            "UID": "411f90404c91064d"
+          },
+          "Version": "3.1.6",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/strscan-3.1.6.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "syntax_suggest",
+          "Identifier": {
+            "PURL": "pkg:gem/syntax_suggest@2.0.3",
+            "UID": "9afd49b8e7902b8a"
+          },
+          "Version": "2.0.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/syntax_suggest-2.0.3.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "syslog",
+          "Identifier": {
+            "PURL": "pkg:gem/syslog@0.3.0",
+            "UID": "cdc3ffb9c61216a6"
+          },
+          "Version": "0.3.0",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/syslog-0.3.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "tempfile",
+          "Identifier": {
+            "PURL": "pkg:gem/tempfile@0.3.1",
+            "UID": "fcd1a4b63d58624f"
+          },
+          "Version": "0.3.1",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/tempfile-0.3.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "test-unit",
+          "Identifier": {
+            "PURL": "pkg:gem/test-unit@3.7.5",
+            "UID": "afe34fe69165ca16"
+          },
+          "Version": "3.7.5",
+          "Licenses": [
+            "Ruby",
+            "BSDL",
+            "PSFL"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/test-unit-3.7.5.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "tilt",
+          "Identifier": {
+            "PURL": "pkg:gem/tilt@2.10.0",
+            "UID": "ae2b3985a1e19ade"
+          },
+          "Version": "2.10.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Layer": {
+            "DiffID": "sha256:897f8579dcd6468ae9f1ba2c29797d846037f6f3595f8fcf91b7e4c19d330dc9"
+          },
+          "FilePath": "usr/local/bundle/specifications/tilt-2.10.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "time",
+          "Identifier": {
+            "PURL": "pkg:gem/time@0.4.2",
+            "UID": "69a91525d098c933"
+          },
+          "Version": "0.4.2",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/time-0.4.2.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "timeout",
+          "Identifier": {
+            "PURL": "pkg:gem/timeout@0.6.0",
+            "UID": "e130b9837f8d0538"
+          },
+          "Version": "0.6.0",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/timeout-0.6.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "timeout",
+          "Identifier": {
+            "PURL": "pkg:gem/timeout@0.6.1",
+            "UID": "5f0353b58d2d93de"
+          },
+          "Version": "0.6.1",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:897f8579dcd6468ae9f1ba2c29797d846037f6f3595f8fcf91b7e4c19d330dc9"
+          },
+          "FilePath": "usr/local/bundle/specifications/timeout-0.6.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "tmpdir",
+          "Identifier": {
+            "PURL": "pkg:gem/tmpdir@0.3.1",
+            "UID": "67274384a18b5dbd"
+          },
+          "Version": "0.3.1",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/tmpdir-0.3.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "tsort",
+          "Identifier": {
+            "PURL": "pkg:gem/tsort@0.2.0",
+            "UID": "45da5d57b9dc604c"
+          },
+          "Version": "0.2.0",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/tsort-0.2.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "typeprof",
+          "Identifier": {
+            "PURL": "pkg:gem/typeprof@0.31.1",
+            "UID": "4208285e0fec9234"
+          },
+          "Version": "0.31.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/typeprof-0.31.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "un",
+          "Identifier": {
+            "PURL": "pkg:gem/un@0.3.0",
+            "UID": "54fc854ff085fbe9"
+          },
+          "Version": "0.3.0",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/un-0.3.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "uri",
+          "Identifier": {
+            "PURL": "pkg:gem/uri@1.1.1",
+            "UID": "d905071cbf962dfc"
+          },
+          "Version": "1.1.1",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/uri-1.1.1.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "weakref",
+          "Identifier": {
+            "PURL": "pkg:gem/weakref@0.1.4",
+            "UID": "94ffb2f9c1ff9fc5"
+          },
+          "Version": "0.1.4",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/weakref-0.1.4.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "yaml",
+          "Identifier": {
+            "PURL": "pkg:gem/yaml@0.4.0",
+            "UID": "37c2e22c2d34059f"
+          },
+          "Version": "0.4.0",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/yaml-0.4.0.gemspec",
+          "AnalyzedBy": "gemspec"
+        },
+        {
+          "Name": "zlib",
+          "Identifier": {
+            "PURL": "pkg:gem/zlib@3.2.3",
+            "UID": "f492f627eb89946d"
+          },
+          "Version": "3.2.3",
+          "Licenses": [
+            "Ruby",
+            "BSD-2-Clause"
+          ],
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "FilePath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/zlib-3.2.3.gemspec",
+          "AnalyzedBy": "gemspec"
+        }
+      ],
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2026-54696",
+          "PkgName": "json",
+          "PkgPath": "usr/local/lib/ruby/gems/4.0.0/specifications/default/json-2.18.3.gemspec",
+          "PkgIdentifier": {
+            "PURL": "pkg:gem/json@2.18.3",
+            "UID": "d7cd470524572d37"
+          },
+          "InstalledVersion": "2.18.3",
+          "FixedVersion": ">= 2.19.9",
+          "Status": "fixed",
+          "Layer": {
+            "DiffID": "sha256:740ba7ad40a3a8cc49cf5a198fb09c9ab103d3fb2f3ba0b0ee73c26c6a66d47a"
+          },
+          "SeveritySource": "ruby-advisory-db",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-54696",
+          "DataSource": {
+            "ID": "ruby-advisory-db",
+            "Name": "Ruby Advisory Database",
+            "URL": "https://github.com/rubysec/ruby-advisory-db"
+          },
+          "Fingerprint": "sha256:ab0db82a465c5c8af46049b67e329cb2e2f95705e76205d7a60a30d5e07052ea",
+          "Title": "json: Ruby JSON: Denial of service via heap buffer overflow with oversized streamed objects",
+          "Description": "Ruby JSON is a JSON implementation for Ruby. Versions 2.9.0 through 2.19.8 are vulnerable to heap buffer overflow when the JSON generator is provided with an oversized streamed object. When streaming to an IO JSON.dump(obj, io) and JSON::State#generate(obj, io) can write past the internal JSON generator buffer when a streamed object contains an\nattacker-controlled string near 16 KB. Exploitation would result in a reliable process crash/denial of service. This issue has been fixed in version 2.19.9.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-122",
+            "CWE-131",
+            "CWE-787"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1,
+            "redhat": 1,
+            "ruby-advisory-db": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 3.7
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 3.7
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-54696",
+            "https://github.com/ruby/json",
+            "https://github.com/ruby/json/blob/master/CHANGES.md#2026-06-11-2199",
+            "https://github.com/ruby/json/commit/996bac686d64e4e3aaeae03b14a7f9ee9695ebdb",
+            "https://github.com/ruby/json/releases/tag/v2.19.9",
+            "https://github.com/ruby/json/security/advisories/GHSA-x2f5-4prf-w687",
+            "https://github.com/rubysec/ruby-advisory-db/blob/master/gems/json/CVE-2026-54696.yml",
+            "https://hackerone.com/reports/3785370",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-54696",
+            "https://rubygems.org/gems/json/versions/2.19.9",
+            "https://www.cve.org/CVERecord?id=CVE-2026-54696"
+          ],
+          "PublishedDate": "2026-06-30T23:17:28.123Z",
+          "LastModifiedDate": "2026-10-25T17:10:00.197Z",
+          "ShadowedByBundler": true,
+          "ShadowedDetail": "bundle exec loads json 3.3.1 (Gemfile-pinned); the flagged 2.18.3 is a stale copy on disk, never loaded at runtime"
+        }
+      ]
+    }
+  ]
+}
