@@ -4,6 +4,8 @@ All notable changes to this project are documented here. Format loosely follows 
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-17 (both facades)
+
 ### Security
 
 - Both facades: `rack` 3.2.8 -> 3.2.9 (pulled in by the `sinatra` 4.2.2 bump), fixing two advisories
