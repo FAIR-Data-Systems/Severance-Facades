@@ -9,7 +9,7 @@ gem 'json'
 # removing separately. Same pin as Severance's external/internal/shallot-facade Gemfiles.
 gem 'net-imap', '~> 0.6'
 gem 'erb', '6.1.0'
-gem 'resolv', '0.8.2'
+gem 'resolv', '0.8.3'
 
 group :test do
   gem 'rspec'
