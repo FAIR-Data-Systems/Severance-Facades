@@ -69,15 +69,53 @@ bump directly.
 You CAN still build and run a local copy yourself while waiting on a patch run:
 `docker build -t fairdatasystems/shallotfacade:local .`
 
+## On the same server as Severance (recommended layout)
+
+**DO NOT set `SHALLOT_FACADE_SEVERANCE_URL` to `localhost`!** Inside the facade's container, `localhost` is the
+facade itself, so it lists no queries and its log shows `ECONNREFUSED`. When the facade, Severance
+External and Internal share a server, put them on one Docker network and call External by name. Then
+External needs no published port at all, and the facade is the only thing outside callers can reach.
+The whole layout -- networks, External, Internal, Virtuoso, checks -- is in Severance's guide
+[Running everything on one server](https://github.com/FAIR-Data-Systems/Severance/blob/master/docs/ONE_SERVER.md). The facade's part, once the `severance` network exists:
+
+`docker-compose.yml`:
+
+```diff
+     ports:
+-      - "${SHALLOT_FACADE_PORT:-4567}:${SHALLOT_FACADE_PORT:-4567}"
++      - "127.0.0.1:${SHALLOT_FACADE_PORT:-4567}:${SHALLOT_FACADE_PORT:-4567}"
+     env_file:
+       - .env
+     environment:
+       ...
+-    extra_hosts:
+-      - "host.docker.internal:host-gateway"
++    networks: [severance]
++
++networks:
++  severance:
++    external: true
+```
+
+`.env` (templates before 2026-12-27 said `localhost`):
+
+```diff
+-SHALLOT_FACADE_SEVERANCE_URL=http://localhost:3000
++SHALLOT_FACADE_SEVERANCE_URL=http://severance-external:3000
+```
+
+`127.0.0.1` keeps the port to the server itself: publish the facade through your reverse proxy, with
+HTTPS. Keep `SHALLOT_FACADE_BIND=0.0.0.0`: that is the address *inside* the container.
+
 ## Configuration reference
 
 | Env var | Meaning |
 | --- | --- |
 | `SHALLOT_FACADE_PORT` / `SHALLOT_FACADE_BIND` | listen port/address, default `4567`/`0.0.0.0` |
 | `SHALLOT_FACADE_BASE_URL` | this facade's own externally-reachable base URL -- see `GET /openapi.json` below |
-| `SHALLOT_FACADE_SEVERANCE_URL` / `SHALLOT_FACADE_SEVERANCE_AUTH_TOKEN` | the Severance External this facade submits queries to, and its Bearer token |
+| `SHALLOT_FACADE_SEVERANCE_URL` / `SHALLOT_FACADE_SEVERANCE_AUTH_TOKEN` | the Severance External this facade submits queries to (never `localhost` -- see above), and its Bearer token |
 | `SHALLOT_FACADE_POLL_INTERVAL` / `SHALLOT_FACADE_POLL_CEILING` | blocking poll loop tuning while waiting for Severance Internal to answer a job |
-| `SHALLOT_FACADE_PRODUCES` | content type(s) this Severance deployment's `RESULT_FORMAT` actually returns -- documentation only, in the OpenAPI doc |
+| `SHALLOT_FACADE_PRODUCES` | content type(s) this Severance deployment's `RESULT_FORMAT` actually returns -- documentation only, in the OpenAPI doc, but callers believe it: `text/csv` for `RESULT_FORMAT=csv` (Severance's default), `application/sparql-results+json` for `json` |
 
 ## Endpoints
 

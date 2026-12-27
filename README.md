@@ -19,6 +19,13 @@ Severance repo itself.  Note that, in all cases, you will need to negotiate with
   
 See each facade's own `README.md` for setup, endpoints, and deployment detail.
 
+**Deploying a facade on the same server as Severance?** Then the facade can be the ONLY thing the
+outside world reaches: put it, External and Internal on a shared Docker network, publish no port for
+External, and publish the facade only on `127.0.0.1` behind your reverse proxy. Severance's guide
+[Running everything on one server](https://github.com/FAIR-Data-Systems/Severance/blob/master/docs/ONE_SERVER.md)
+has the whole layout, and each facade's README has its own part. **Never point a facade at
+`localhost`** -- inside a container, that is the container itself.
+
 ## Security pipeline
 
 `Security/security-patch.sh` builds both images fresh from source, OS-patches them, pushes, Trivy-scans,

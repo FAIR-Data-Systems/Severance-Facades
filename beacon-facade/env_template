@@ -3,8 +3,10 @@
 BEACON_PORT=4567
 BEACON_BIND=0.0.0.0
 
-# Severance External endpoint this facade submits queries to
-BEACON_SEVERANCE_URL=http://localhost:3000
+# Severance External endpoint this facade submits queries to. NEVER localhost: inside the container
+# that is the facade itself. On the same server as Severance, use http://severance-external:3000 on a
+# shared Docker network -- see README "On the same server as Severance".
+BEACON_SEVERANCE_URL=http://severance-external:3000
 # REQUIRED: the AUTH_TOKEN of that Severance External (never its INNIE_TOKEN).
 # The facade refuses to start without it.
 BEACON_SEVERANCE_AUTH_TOKEN=

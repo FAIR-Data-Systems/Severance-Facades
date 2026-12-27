@@ -4,6 +4,21 @@ All notable changes to this project are documented here. Format loosely follows 
 
 ## [Unreleased]
 
+### Documentation (both facades)
+
+- **New section "On the same server as Severance (recommended layout)"** in each facade's README: the
+  facade, Severance External and Internal on one Docker network, External with no published port, the
+  facade on `127.0.0.1` behind a reverse proxy -- so the facade is the only thing outside callers can
+  reach. Links Severance's new guide `docs/ONE_SERVER.md`, which has the whole layout and was tested end
+  to end on 2026-12-27 with `shallotfacade:2026-12-17`. Mark Wilkinson set the goal (only the facade
+  public), ran the layout on the SIMPATHIC server, and asked for it to be documented.
+- **`..._SEVERANCE_URL` no longer defaults to `localhost`** in either `env_template`: inside the
+  container that is the facade itself (the facade then lists no queries, `ECONNREFUSED`). The default is
+  now `http://severance-external:3000`, the name the layout above gives External.
+- **`SHALLOT_FACADE_PRODUCES` in `env_template` is now `text/csv`**, matching Severance's default
+  `RESULT_FORMAT=csv`; the README says which value goes with which format. (The code's own default,
+  used when the variable is unset, is unchanged.)
+
 ## [0.2.1] - 2026-12-17 (both facades)
 
 ### Security

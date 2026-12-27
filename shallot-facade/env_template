@@ -9,9 +9,11 @@ SHALLOT_FACADE_BIND=0.0.0.0
 SHALLOT_FACADE_BASE_URL=http://localhost:4567
 
 # Severance External endpoint this facade submits queries to, and the token it authenticates with.
+# NEVER localhost: inside the container that is the facade itself. On the same server as Severance, use
+# http://severance-external:3000 on a shared Docker network -- see README "On the same server as Severance".
 # Needs Severance's before-filter fix (see CHANGELOG.md "Fixed" entry, 2026-09) to reach
 # GET /severance/jobs/:uuid and GET /severance/available_queries at all.
-SHALLOT_FACADE_SEVERANCE_URL=http://localhost:3000
+SHALLOT_FACADE_SEVERANCE_URL=http://severance-external:3000
 # REQUIRED: the AUTH_TOKEN of that Severance External (never its INNIE_TOKEN). The facade refuses to
 # start without it.
 SHALLOT_FACADE_SEVERANCE_AUTH_TOKEN=
@@ -24,5 +26,5 @@ SHALLOT_FACADE_POLL_CEILING=20
 
 # Content type(s) this Severance deployment's RESULT_FORMAT actually returns (csv -> text/csv, json ->
 # application/sparql-results+json) -- purely documentation for the OpenAPI doc this facade serves;
-# comma-separated if more than one is genuinely possible.
-SHALLOT_FACADE_PRODUCES=application/sparql-results+json
+# comma-separated if more than one is genuinely possible. Severance's own default is RESULT_FORMAT=csv.
+SHALLOT_FACADE_PRODUCES=text/csv
